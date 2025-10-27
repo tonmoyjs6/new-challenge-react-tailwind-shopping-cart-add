@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Leather Watch",
+    "description": "A classic men's leather watch with timeless design and durable build.",
+    "currentBidPrice": 85.50,
+    "timeLeft": "2h 15m",
+    "bidsCount": 12,
+    "image": "https://i.ibb.co.com/NdTGGTtV/download-3.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Wireless Bluetooth Headphones",
+    "description": "Noise-cancelling over-ear headphones with premium sound and long battery life.",
+    "currentBidPrice": 120.00,
+    "timeLeft": "5h 48m",
+    "bidsCount": 20,
+    "image": "https://images.unsplash.com/photo-1519677100203-a0e668c92439"
+  },
+  {
+    "id": 3,
+    "title": "MacBook Pro 2021",
+    "description": "Apple M1 Pro chip, 16GB RAM, 512GB SSD – excellent condition with box.",
+    "currentBidPrice": 1500.00,
+    "timeLeft": "1d 3h",
+    "bidsCount": 45,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+  },
+  {
+    "id": 4,
+    "title": "Antique Wooden Chair",
+    "description": "Handcrafted 19th-century wooden chair with intricate carvings.",
+    "currentBidPrice": 230.75,
+    "timeLeft": "3h 22m",
+    "bidsCount": 8,
+    "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7"
+  },
+  {
+    "id": 5,
+    "title": "Canon DSLR Camera",
+    "description": "Canon EOS 90D with 18-135mm lens kit – perfect for photography enthusiasts.",
+    "currentBidPrice": 980.99,
+    "timeLeft": "22h 10m",
+    "bidsCount": 34,
+    "image": "https://i.ibb.co.com/0yZZnBcp/download-2.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Gaming Laptop",
+    "description": "High-performance gaming laptop with RTX 4060 GPU and 16GB RAM.",
+    "currentBidPrice": 1275.50,
+    "timeLeft": "6h 55m",
+    "bidsCount": 28,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+  },
+  {
+    "id": 7,
+    "title": "Sneaker Collection - Limited Edition",
+    "description": "Rare limited-edition sneakers set from 2022 Nike collection.",
+    "currentBidPrice": 410.25,
+    "timeLeft": "12h 30m",
+    "bidsCount": 15,
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f"
+  },
+  {
+    "id": 8,
+    "title": "iPhone 14 Pro Max",
+    "description": "Brand new condition, 256GB, Deep Purple color, unlocked for all carriers.",
+    "currentBidPrice": 1250.00,
+    "timeLeft": "18h 45m",
+    "bidsCount": 50,
+    "image": "https://i.ibb.co.com/KzNskmGm/download.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Smart LED TV 55-inch",
+    "description": "4K Ultra HD Smart LED TV with HDR10 and built-in streaming apps.",
+    "currentBidPrice": 670.00,
+    "timeLeft": "4h 10m",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co.com/b9TtZ7D/download-1.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Electric Mountain Bike",
+    "description": "Powerful e-bike with 750W motor, 48V battery, and 60-mile range.",
+    "currentBidPrice": 1650.00,
+    "timeLeft": "2d 6h",
+    "bidsCount": 25,
+    "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65"
+  }
+]
